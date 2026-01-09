@@ -1,0 +1,50 @@
+# ====================
+# DATASETS (IGNORE)
+# ====================
+data/
+dataset/
+datasets/
+images/
+annotations/
+labels/
+*.bmp
+*.png
+*.jpg
+*.jpeg
+
+# ====================
+# OUTPUTS (IGNORE ALL)
+# ====================
+outputs/*
+!outputs/accuracy_report.xlsx
+
+# ====================
+# MODEL FILES
+# ====================
+*.pth
+*.pt
+*.h5
+
+# ====================
+# CSV (IGNORE)
+# ====================
+*.csv
+
+# ====================
+# PYTHON CACHE
+# ====================
+__pycache__/
+*.pyc
+
+# ====================
+# ENVIRONMENT
+# ====================
+venv/
+env/
+
+# ====================
+# EDITOR / OS
+# ====================
+.vscode/
+.idea/
+.DS_Store
